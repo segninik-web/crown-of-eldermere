@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Crown of Eldermere</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="game">
+    <header>
+      <div class="brand"><span class="crest">✦</span><div><small>The Kingdom of</small><h1>Eldermere</h1></div></div>
+      <div class="resources">
+        <div><span class="coin gold">●</span><span><small>Gold</small><b id="gold">120</b></span></div>
+        <div><span class="coin food">◆</span><span><small>Food</small><b id="food">80</b></span></div>
+        <div><span class="coin renown">★</span><span><small>Renown</small><b id="renown">10</b></span></div>
+        <div class="turn"><small id="season">Spring</small><b>Turn <span id="turn">1</span>/20</b></div>
+      </div>
+    </header>
+
+    <section class="layout">
+      <aside class="left panel">
+        <div class="panel-title"><small>Royal Council</small><h2>The Realm</h2></div>
+        <dl class="realm">
+          <div><dt>Provinces</dt><dd id="provinceCount">4</dd></div>
+          <div><dt>Army</dt><dd id="armyCount">36</dd></div>
+          <div><dt>Tax income</dt><dd id="income">+63</dd></div>
+        </dl>
+        <div class="goal"><span>♛</span><div><small>Victory goal</small><b>Control 7 provinces</b></div></div>
+        <p id="status">Choose a neighboring province to expand your realm.</p>
+        <button id="endTurn" class="end-turn">End Turn <span>→</span></button>
+      </aside>
+
+      <section class="map-wrap">
+        <div id="map" class="map" aria-label="Kingdom map"></div>
+      </section>
+
+      <aside class="right panel">
+        <div class="panel-title"><small>Selected Province</small><h2 id="provinceName">Ashenhold</h2></div>
+        <div id="flourish" class="flourish">♟</div>
+        <div class="owner"><i id="ownerDot"></i><span id="provinceOwner">Your realm</span></div>
+        <dl class="details">
+          <div><dt>Army</dt><dd id="provinceArmy">12</dd></div>
+          <div><dt>Income</dt><dd id="provinceIncome">+18 gold</dd></div>
+          <div><dt>Terrain</dt><dd id="provinceTerrain">Plains</dd></div>
+          <div><dt>Fortification</dt><dd id="provinceDefense">0</dd></div>
+        </dl>
+        <div id="actions" class="actions"></div>
+      </aside>
+    </section>
+  </main>
+  <div id="toast" class="toast"></div>
+  <script src="game.js"></script>
+</body>
+</html>
